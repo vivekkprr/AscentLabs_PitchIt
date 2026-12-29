@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sulk: the plant stake with feelings</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&family=Gaegu:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="#top" class="logo">Sulk</a>
+    <nav>
+      <a href="#features">Features</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div>
+        <h1 class="hero-title">Sulk</h1>
+        <p class="hero-tagline">Your plant has complaints. Now you’ll hear them.</p>
+        <p class="hero-text">A small soil stake that checks moisture and light, then texts you in your plant’s own dramatic voice.</p>
+      </div>
+
+      <div class="demo">
+        <p class="bubble" id="plant-message" aria-live="polite">I’m fine. Don’t make it weird.</p>
+        <div class="plant" id="plant">🪴</div>
+        <h3 id="mood">Mood: Happy 😊</h3>
+        <label for="moisture">Drag to water the plant</label>
+        <input type="range" id="moisture" min="0" max="100" value="55">
+        <div class="scale"><span>0</span><span>25</span><span>50</span><span>75</span><span>100</span></div>
+        <p id="level">Moisture: 55%</p>
+        <button type="button" class="button" id="sensor-button">Use sensor data</button>
+        <p id="sensor-status" aria-live="polite">Manual mode</p>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <h2>What it nags you about</h2>
+      <div class="features">
+        <article class="feature">
+          <h3>Plant complaints</h3>
+          <p>Your plant tells you when it is thirsty, has had too much water or needs more light.</p>
+        </article>
+        <article class="feature">
+          <h3>Plant moods</h3>
+          <p>Your plant is thirsty, happy or soggy, depending on how moist the soil is.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="logo">Sulk</p>
+    <nav>
+      <a href="#features">Features</a>
+    </nav>
+    <p>© <span id="year">2026</span> Sulk. A made-up product for a class project.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
